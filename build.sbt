@@ -10,7 +10,7 @@ val slf4jVersion = "2.0.20"
 
 val scalaJava8CompatVersion = "1.0.2"
 
-val awsSdkVersion = "2.59.12"
+val awsSdkVersion = "2.59.16"
 
 val meteorVersion = "1.0.84"
 
